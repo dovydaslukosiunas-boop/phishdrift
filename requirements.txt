@@ -1,0 +1,14 @@
+# Rinkimo ir paruošimo moduliai naudoja tik Python standartinę biblioteką (Python 3.10+).
+# Vertinimui (versijos pagal analitinės dalies 3 lentelę):
+scikit-learn==1.9.1
+xgboost==3.4.1
+numpy
+pandas
+matplotlib
+fastapi==0.144.0
+uvicorn
+httpx  # tik testams (FastAPI TestClient)
+joblib
+tldextract==5.4.0
+pytest
+truststore  # neprivalomas: SSL sertifikatų grandinė Windows sistemoje
